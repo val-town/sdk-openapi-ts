@@ -170,9 +170,8 @@ a weekly schedule (and via manual dispatch):
 Merging that PR creates the release tag; `.github/workflows/publish.yml`
 publishes the package to npm.
 
-> The `.github/` directory is written relative to this package's root so that
-> when the port is extracted into its own repository you can move/keep it there
-> unchanged.
+> The `.github/` directory lives at this repository's root: `regenerate.yml`
+> pushes regenerated code to `main` and then runs release-please from here.
 
 ## Why openapi-ts
 
