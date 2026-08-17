@@ -1,6 +1,6 @@
 {
   "name": "@valtown/sdk-openapi-ts",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Port of the official Val Town TypeScript library, generated with Hey API's openapi-ts instead of Stainless.",
   "author": "Val Town <support@val.town>",
   "license": "MIT",
